@@ -3,7 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Easy Growth Planner</title>
+<title>Easy Growth Planner – Free Compound Interest Calculator</title>
+<!-- Search engines: what the page is about -->
+<meta name="description" content="Free compound interest and savings goal calculator. Compare options side by side, set a goal, use any currency and allow for inflation. No sign-up.">
+<link rel="canonical" href="https://pearl-vision.github.io/easy-growth-calculator/">
+<meta name="robots" content="index, follow">
+<!-- Icons for browser tabs, phones and search results -->
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#4f46e5">
+<!-- Link previews on Facebook, WhatsApp, LinkedIn, X and others -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Easy Growth Planner">
+<meta property="og:title" content="Easy Growth Planner – Compare. Plan. Grow.">
+<meta property="og:description" content="A free calculator to see how your savings could grow. Compare options, set a goal and use your own currency.">
+<meta property="og:url" content="https://pearl-vision.github.io/easy-growth-calculator/">
+<meta property="og:image" content="https://pearl-vision.github.io/easy-growth-calculator/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Easy Growth Planner: a smiling gold coin with a leaf beside rising bars. Compare. Plan. Grow.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Easy Growth Planner – Compare. Plan. Grow.">
+<meta name="twitter:description" content="A free calculator to see how your savings could grow. Compare options, set a goal and use your own currency.">
+<meta name="twitter:image" content="https://pearl-vision.github.io/easy-growth-calculator/og-image.png">
+<!-- Tells Google this is a free finance web app -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Easy Growth Planner",
+  "url": "https://pearl-vision.github.io/easy-growth-calculator/",
+  "description": "Free compound interest and savings goal calculator. Compare options side by side, set a goal, use any currency, allow for inflation, and compare buying a house with investing.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (works in a web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "image": "https://pearl-vision.github.io/easy-growth-calculator/og-image.png"
+}
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
   :root {
@@ -45,6 +85,7 @@
   }
   header h1 { margin: 0 0 6px; font-size: clamp(1.5rem, 4vw, 2.2rem); }
   header p { margin: 0; opacity: 0.9; }
+  header .intro { margin-top: 4px; font-size: 0.85rem; opacity: 0.8; }
   main { max-width: 1280px; margin: -40px auto 40px; padding: 0 16px; }
   /* Page layout: rows of cards. Rows 1 and 3 have two cards side by side; row 2 has the four options and the Goal finder. */
   main > .row, main > .card { margin-bottom: 20px; }
@@ -260,6 +301,7 @@
 <header>
   <h1>Easy Growth Planner</h1>
   <p>Compare. Plan. Grow.</p>
+  <p class="intro">A free compound interest and savings goal calculator, in your own currency.</p>
 </header>
 
 <main>

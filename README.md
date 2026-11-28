@@ -56,6 +56,12 @@ Options B, C and D are left out of the comparison until you type a starting amou
 
 Found a mistake or have an idea? Use the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSen8tOrDVLJdkpFpjhgKqawVwHMIy0JHeH_Q8XEy8JMrlayGw/viewform).
 
+## Search and sharing
+
+- `sitemap.xml` lists the pages for search engines (submit it in Google Search Console and Bing Webmaster Tools).
+- The pages have a description, Open Graph and X/Twitter tags, so shared links show `og-image.png` with the title. `favicon.png` and `icon-192.png` are the site icons (EGP the coin).
+- The main page tells Google it is a free finance web app (schema.org `WebApplication`).
+
 ## Run locally
 
 Open `index.html` in any browser.
